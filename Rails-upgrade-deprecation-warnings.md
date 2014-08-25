@@ -1,0 +1,2 @@
+* DEPRECATION WARNING: The InstanceMethods module inside ActiveSupport::Concern will be no longer included automatically. Please define instance methods directly in ViewableObject instead. (called from include at /Users/samh/src/opencongress/app/models/roll_call.rb:32)
+* DEPRECATION WARNING: silence is deprecated and will be removed from Rails 4.0. (called from table_exists_with_silencer? at (eval):2)
