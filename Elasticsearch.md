@@ -1,0 +1,1 @@
+This entry will cover how OpenCongress integrates and utilizes Elasticsearch so developers can better understand how to maintain or extend it.
