@@ -12,9 +12,9 @@ We use the gem [elasticsearch-rails](https://github.com/elasticsearch/elasticsea
 
 // TODO
 
-1) configure elasticsearch
-2) config/initializers/elasticsearch.rb
-3) app/models/search.rb
-4) app/concerns/searchable_object.rb
-5) searchable models
+1. configure elasticsearch
+2. config/initializers/elasticsearch.rb
+3. app/models/search.rb
+4. app/concerns/searchable_object.rb
+5. searchable models
 
