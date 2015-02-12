@@ -4,9 +4,9 @@ Search engine robots, facebook, twitter, and users rely on tags within the `<hea
 
 We define these meta tag values on every request by using a generic `ApplicationController#set_meta_tags` method, along with service-specific overrides.
 
-Developers can set controller and/or action-specific defaults by creating a method called `controller_meta_tags` for controller-specific or `\<action\>_meta_tags` for action-specific in subclasses of `ApplicationController`. These methods should call the service-specific `set_meta_tags` methods defined in `ApplicationController`. If both methods are defined for a particular controller and action combination then the action-specific will override values set in the controller-specific. This pdesign maintains a specificity hierarchy of application -> controller -> action with inheritance of meta tags.
+Developers can set controller and/or action-specific defaults by creating a method called `controller_meta_tags` for controller-specific or `\<action\>_meta_tags` for action-specific in subclasses of `ApplicationController`. These methods should call the service-specific `set_meta_tags` methods defined in `ApplicationController`. If both methods are defined for a particular controller and action combination then the action-specific will override values set in the controller-specific. This design maintains a specificity hierarchy of application -> controller -> action with inheritance of meta tags.
 
-One important caveat is the following line in `ApplicationController`:
+**One important caveat is the following line in `ApplicationController`:**
 
     before_render -> { send_if_method_exists('controller_meta_tags') and send_if_method_exists("#{action_name}_meta_tags") }
 
@@ -32,4 +32,4 @@ In `BillController`
       })
     end
 
-The `controller_meta_tags` method sets the controller-specific defaults. The `show_meta_tags` method sets the action-specific defaults for the **show** action. The methods that they call: `set_meta_tags` and `set_meta_tags_for_twitter` give granular level control of which meta tags to set for which service. These are defined, again, in `ApplicationController`.
+In the above snippet, the `controller_meta_tags` method sets the controller-specific defaults. The `show_meta_tags` method sets the action-specific defaults for the **show** action. The methods that they call: `set_meta_tags` and `set_meta_tags_for_twitter` give granular level control of which meta tags to set for which service. These are defined, again, in `ApplicationController`.
