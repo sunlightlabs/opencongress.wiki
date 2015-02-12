@@ -4,7 +4,7 @@ Search engine robots, facebook, twitter, and users rely on tags within the `<hea
 
 We define these meta tag values on every request by using a generic `ApplicationController#set_meta_tags` method, along with service-specific overrides.
 
-Developers can set controller and/or action-specific defaults by creating a method called `controller_meta_tags` for controller-specific or `\<action\>_meta_tags` for action-specific in subclasses of `ApplicationController`. These methods should call the service-specific `set_meta_tags` methods defined in `ApplicationController`. If both methods are defined for a particular controller and action combination then the action-specific will override values set in the controller-specific. This design maintains a specificity hierarchy of application -> controller -> action with inheritance of meta tags.
+Developers can set controller and/or action-specific defaults by creating a method called `controller_meta_tags` for controller-specific or `<action>_meta_tags` for action-specific in subclasses of `ApplicationController`. These methods should call the service-specific `set_meta_tags` methods defined in `ApplicationController`. If both methods are defined for a particular controller and action combination then the action-specific will override values set in the controller-specific. This design maintains a specificity hierarchy of application -> controller -> action with inheritance of meta tags.
 
 **One important caveat is the following line in `ApplicationController`:**
 
