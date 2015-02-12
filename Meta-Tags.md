@@ -32,4 +32,4 @@ In `BillController`
       })
     end
 
-In the above snippet, the `controller_meta_tags` method sets the controller-specific defaults. The `show_meta_tags` method sets the action-specific defaults for the **show** action. The methods that they call: `set_meta_tags` and `set_meta_tags_for_twitter` give granular level control of which meta tags to set for which service. These are defined, again, in `ApplicationController`.
+In the above snippet, the `controller_meta_tags` method sets the controller-specific defaults. The `show_meta_tags` method sets the action-specific defaults for the **show** action. The methods that they call: `set_meta_tags` and `set_meta_tags_for_twitter` give granular level control of which meta tags to set for which service. These methods are defined, again, in the parent class `ApplicationController`.
